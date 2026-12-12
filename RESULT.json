@@ -1,0 +1,42 @@
+{
+  "status": "SOLVED",
+  "headline": "An exact graph-interval and colored-clique characterization of neighborly metrizability; the sharp missing-edge threshold is eight.",
+  "scope": "Proposed mathematical answer to Oberwolfach Report 1/2026, printed p.69. Finite simple hosts, one connected component at a time, positive edge lengths, shortest-path ties allowed. No claim of priority, peer review, polynomial recognition, or finite induced basis.",
+  "theorems": [
+    "Neighborly.classify_by_bands: exclusion of intervals indexed by graph-independent minimal single-tip diagrams.",
+    "Neighborly.classify_by_cliques: equivalent compatibility test on marked nonedges and pairs at distance at least three.",
+    "The sharp extremal corollary: every graph with at most seven missing edges passes. For every n ≥ 7 a failing graph exists with exactly eight missing edges.",
+    "A 2r+1 vertex kernel and a theoretical 2^O(r log(r+2)) + polynomial preprocessing decision algorithm for r missing pairs."
+  ],
+  "lean_files": [
+    "lean/Ledger.lean",
+    "lean/Routes.lean",
+    "lean/Literal.lean",
+    "lean/Triangles.lean",
+    "lean/Grammar.lean",
+    "lean/Sparse.lean",
+    "lean/Clique.lean",
+    "lean/SharpStructure.lean",
+    "lean/SharpTier.lean",
+    "lean/SharpCharts.lean",
+    "lean/SharpDense.lean"
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "named_theorems": 149,
+  "axiom_upper_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "formal_scope": "The central graph criteria are kernel theorems with ordered-list equivalence. The extremal corollary combines checked structural lemmas, ternary metric, finite charts and a seven-vertex counterexample with explicit paper interfaces; it uses an external result for order ≤ 6. See README.md and SHARP.md for all delimiters.",
+  "python_exact": [
+    "verification/verify.py: all 772 connected labelled hosts of orders 1–5, a 13-edge obstruction from edges only, all 16 and 32768 hosts of two explicit intervals, and both negative controls.",
+    "verification/sharp_check.py: 26296 residual records; 306 exceptions to binary separation, all reconstructed via exact semimetrics.",
+    "verification/trilevel.py: independent 26296 residual cases with strictly positive three-level metrics.",
+    "verification/check_charts.py: 689 normalized unit-choice certificates; direct coverage of 7170 shortcut and 19126 unshortened cases."
+  ],
+  "verify_cmd": "bash verification/verify.sh",
+  "verify_exit_code": 0,
+  "log": "verification/verification.log"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Neighborly Graph Metrizability via Punctured Triangle Diagrams",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "description": "<p>We give an exact combinatorial classification of weak neighborly graph metrizability by a generated family of finite marked graph intervals, and prove that the densest failing graphs have eight missing edges at every order at least seven. The statement permits equal shortest-path lengths.</p><p>11 Lean 4.33.1 modules check the finite and algebraic arguments. Independent exact scripts and cold Lean replay. The boundary for graphs of order at most six is a cited result.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "MIT",
+  "version": "1.0.0"
+}

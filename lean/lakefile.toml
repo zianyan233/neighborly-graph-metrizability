@@ -1,0 +1,13 @@
+name = "neighborly_metrizability"
+version = "1.0.0"
+defaultTargets = ["Neighborly"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Neighborly"
+roots = ["Ledger","Routes","Literal","Triangles","Grammar","Sparse","Clique","SharpStructure","SharpTier","SharpCharts","SharpDense"]
+leanOptions = {warningAsError = true}

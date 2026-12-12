@@ -1,0 +1,343 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Ledger
+'Neighborly.value_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.value_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.value_token' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.value_right_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.value_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.value_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Packet.repeat' depends on axioms: [propext, Quot.sound]
+'Neighborly.Packet.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.cross_at' depends on axioms: [propext, Quot.sound]
+'Neighborly.cross_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.cut_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.cut_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.lift_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.supports_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.digon_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.lift_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.packet_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Routes
+'Neighborly.Word.snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Chosen.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Chosen.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.unique_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.fill_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.fill_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.fill_includes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sketch.fill_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sketch.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Trip.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Chosen.trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Chosen.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sketch.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Literal
+'Neighborly.Literal.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.iff_unique_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.substring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Literal.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Triangles
+'Neighborly.tiles_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Packet.enlarge' depends on axioms: [propext]
+'Neighborly.tiles_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.tiles_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.tiles_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.tri_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.red_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Feasible.blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Feasible.red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Feasible.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Feasible.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Feasible.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.no_digon_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Grammar
+'Neighborly.Word.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.pruned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Active.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.still_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.keep_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.lower_le_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Bad.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Pattern.forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.forbidden_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.host_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sparse
+'Neighborly.seed_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.seed_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.seed_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.seed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.seed_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.one_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.one_split_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Stencil.forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Routing.cover_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.obstruction_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Band.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.classify_by_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Clique
+'Neighborly.inside_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Word.local_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Vertex.on_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Cover.rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.paste_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Rainbow.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.cover_iff_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.classify_by_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SharpStructure
+'Neighborly.LabelDist.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.LabelDist.insert_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.LabelDist.subdivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.LabelDist.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.WindowData.no_triangle' does not depend on any axioms
+'Neighborly.WindowData.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.WindowData.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SharpTier
+'Neighborly.Sharp.via_comm' does not depend on any axioms
+'Neighborly.Sharp.tier_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.tier_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.long_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SharpCharts
+'Neighborly.Sharp.readZip' depends on axioms: [propext]
+'Neighborly.Sharp.checked' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input0' depends on axioms: [propext]
+'Neighborly.Sharp.table0' depends on axioms: [propext]
+'Neighborly.Sharp.chart0' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input1' depends on axioms: [propext]
+'Neighborly.Sharp.table1' depends on axioms: [propext]
+'Neighborly.Sharp.chart1' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input2' depends on axioms: [propext]
+'Neighborly.Sharp.table2' depends on axioms: [propext]
+'Neighborly.Sharp.chart2' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input3' depends on axioms: [propext]
+'Neighborly.Sharp.table3' depends on axioms: [propext]
+'Neighborly.Sharp.chart3' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input4' depends on axioms: [propext]
+'Neighborly.Sharp.table4' depends on axioms: [propext]
+'Neighborly.Sharp.chart4' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input5' depends on axioms: [propext]
+'Neighborly.Sharp.table5' depends on axioms: [propext]
+'Neighborly.Sharp.chart5' depends on axioms: [propext, Quot.sound]
+'Neighborly.Sharp.input6' depends on axioms: [propext]
+'Neighborly.Sharp.table6' depends on axioms: [propext]
+'Neighborly.Sharp.chart6' depends on axioms: [propext, Quot.sound]
+Checking SharpDense
+'Neighborly.Sharp.dense_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.dense_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neighborly.Sharp.dense_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+Named theorems checked: 149
+{
+  "examples": [
+    {
+      "color_count": 6,
+      "cut_witnesses": 6,
+      "forbidden_hosts": 16,
+      "forced_edges": 9,
+      "free_pairs": 4,
+      "graph": "Na",
+      "marks": 6,
+      "original_faces": 10,
+      "rebuilt_faces": 22,
+      "vertices": 7
+    },
+    {
+      "color_count": 10,
+      "cut_witnesses": 10,
+      "forbidden_hosts": 32768,
+      "forced_edges": 15,
+      "free_pairs": 15,
+      "graph": "Petersen",
+      "marks": 10,
+      "original_faces": 18,
+      "rebuilt_faces": 42,
+      "vertices": 10
+    }
+  ],
+  "from_edges_only": {
+    "histogram": {
+      "maps": 47312,
+      "simplex": 1
+    },
+    "marks": {
+      "ac": "s",
+      "ax": "t",
+      "bc": "t",
+      "by": "s",
+      "sy": "x",
+      "tx": "y"
+    },
+    "pivot": "xy",
+    "word_choices": [
+      "asc",
+      "btc",
+      "sxy",
+      "tyx",
+      "atyx",
+      "bsxy"
+    ]
+  },
+  "labelled_upto_5": {
+    "connected_hosts": 772,
+    "maps": 54120
+  },
+  "negative_controls": {
+    "blocked_far_paths": 4,
+    "control_no_cut": "positive_metric_verified"
+  }
+}
+{
+  "all_cases": 26296,
+  "charts": [
+    {
+      "cases": 14352,
+      "extra": 306,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "n": 7,
+      "short": 4
+    },
+    {
+      "cases": 11928,
+      "extra": 0,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "n": 8,
+      "short": 4
+    },
+    {
+      "cases": 4,
+      "extra": 0,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          1,
+          2
+        ]
+      ],
+      "n": 7,
+      "short": 2
+    },
+    {
+      "cases": 4,
+      "extra": 0,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ]
+      ],
+      "n": 7,
+      "short": 2
+    },
+    {
+      "cases": 4,
+      "extra": 0,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "n": 7,
+      "short": 2
+    },
+    {
+      "cases": 4,
+      "extra": 0,
+      "long": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "n": 7,
+      "short": 2
+    }
+  ],
+  "integer_exceptions": 30,
+  "max_integer": 4
+}
+7 ((0, 1, 2, 3),) 14352 [9726, 3996, 594, 36]
+8 ((0, 1, 2, 3),) 11928 [9384, 2448, 96, 0]
+7 ((0, 1, 2, 3), (4, 0, 1, 2)) 4 [4, 0, 0, 0]
+7 ((0, 1, 2, 3), (0, 1, 2, 4)) 4 [4, 0, 0, 0]
+7 ((0, 1, 2, 3), (4, 1, 2, 3)) 4 [4, 0, 0, 0]
+7 ((0, 1, 2, 3), (1, 2, 3, 4)) 4 [4, 0, 0, 0]
+{"full": {"all_unit_steps": 19126, "covered_by_chart": 7170}, "normalized": [40, 88, 89, 80, 148, 127, 117], "total": 689}
