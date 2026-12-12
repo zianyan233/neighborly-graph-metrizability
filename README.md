@@ -1,5 +1,7 @@
 # Neighborly Graph Metrizability via Punctured Triangle Diagrams
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133652.svg)](https://doi.org/10.5281/zenodo.25133652)
+
 **Yuanhongde Wang** · [ORCID](https://orcid.org/0009-0002-0915-1481) · Research preprint · 12 December 2026
 
 [Paper (PDF)](paper/main.pdf) · [TeX](paper/main.tex) · [Detailed proof](PROOF.md) · [Sharp density bound](SHARP.md) · [Verification log](verification/verification.log)
